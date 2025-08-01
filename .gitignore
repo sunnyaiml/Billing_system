@@ -1,0 +1,18 @@
+# Ignore Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environment folder
+myenv/
+
+# Ignore VSCode settings folder
+.vscode/
+
+
+# Ignore system files
+.DS_Store
+
+# Ignore pip cache
+pip-log.txt
+pip-delete-this-directory.txt
